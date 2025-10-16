@@ -1,0 +1,13 @@
+ticket_id,text,label,text_clean
+1,My internet stopped working since morning,technical,my internet stopped working since morning
+2,I was double charged for my subscription,billing,i was double charged for my subscription
+3,Unable to reset my password,account,unable to reset my password
+4,I want to cancel my subscription,billing,i want to cancel my subscription
+5,App crashes when I click on login,technical,app crashes when i click on login
+6,Please add dark mode feature,feature_request,please add dark mode feature
+7,Website not loading on my laptop,technical,website not loading on my laptop
+8,Refund not received after cancellation,billing,refund not received after cancellation
+9,Can I change my email address?,account,can i change my email address
+10,This is spam advertisement,spam,this is spam advertisement
+11,Stop sending promotional mails,spam,stop sending promotional mails
+12,Add an option to export my data,feature_request,add an option to export my data

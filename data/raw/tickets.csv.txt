@@ -1,0 +1,12 @@
+ticket_id,text,label
+1,"My internet stopped working since morning","technical"
+2,"I was double charged for my subscription","billing"
+3,"Unable to reset my password","account"
+4,"I want to cancel my subscription","billing"
+5,"App crashes when I click on login","technical"
+6,"Please add dark mode feature","feature_request"
+7,"Website not loading on my laptop","technical"
+8,"Refund not received after cancellation","billing"
+9,"Can I change my email address?","account"
+10,"This is spam advertisement","spam"
+11,"Stop sending promotional mails","spam"
